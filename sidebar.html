@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1ShortLink Bypasser</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <div class="header">
+        <div class="header-title">
+          <div class="pulse-dot"></div>
+          1ShortLink Bypasser
+        </div>
+        <div class="header-actions">
+          <button id="open-all-btn" class="btn btn-primary" title="Mở tất cả Link">Open All</button>
+          <div class="export-group">
+            <select id="export-format" class="select-modern">
+              <option value="txt">Text</option>
+              <option value="json">JSON</option>
+            </select>
+            <button id="export-btn" class="btn btn-export">Export</button>
+          </div>
+          <button id="clear-btn" class="btn btn-clear">Clear</button>
+        </div>
+      </div>
+      <div class="content" id="url-list">
+        <div class="empty-state">
+          <div class="empty-icon">🔗</div>
+          <div class="empty-text">Đang chờ bắt link...</div>
+          <div class="empty-subtext">Hãy mở một trang trên 1shortlink.com để bắt đầu tự động trích xuất.</div>
+        </div>
+      </div>
+    </div>
+    <script src="sidebar.js"></script>
+  </body>
+</html>
